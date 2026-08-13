@@ -1,6 +1,8 @@
 * text=auto eol=lf
 
+*.php linguist-language=PHP
 *.blade.php linguist-language=PHP
+
 *.blade.php diff=html
 *.css diff=css
 *.html diff=html
